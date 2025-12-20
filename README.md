@@ -46,7 +46,7 @@ Your API is successfully deployed on Railway:
 ---
 
 ## 👨‍💻 Developer
-*Karthik*
+*Bala krishna.B*
 
 ---
 
